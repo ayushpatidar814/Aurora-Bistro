@@ -15,7 +15,7 @@ function signToken(user) {
 
 const register = async (req, res, next) => {
   try {
-    const { name, email, password } = req.body;
+    const { name, email, password, phone } = req.body;
 
     const existing = await User.findOne({ email });
     if (existing) return next(new AppError(409, "Email already in use"));
@@ -27,12 +27,13 @@ const register = async (req, res, next) => {
       name,
       email,
       passwordHash,
+      phone,
       role: isFirstAdmin ? "admin" : "customer"
     });
 
     return res.status(201).json({
       success: true,
-      data: { user: { id: String(user._id), name: user.name, email: user.email, role: user.role }, token: signToken(user) }
+      data: { user: { id: String(user._id), name: user.name, email: user.email, phone: user.phone, role: user.role }, token: signToken(user) }
     });
   } catch (err) {
     return next(err);

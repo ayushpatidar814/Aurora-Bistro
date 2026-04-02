@@ -6,7 +6,7 @@ import { authRequired } from "../middlewares/auth.js";
 import { requireAdmin } from "../middlewares/requireAdmin.js";
 import { create, getAll, getById, update, removeMenu } from "../controllers/menuController.js";
 import { createOrUpdateReview } from "../controllers/reviewController.js";
-import remove from "winston";
+import { upload } from "../middlewares/multer.js";
 
 const router = express.Router();
 
@@ -36,14 +36,14 @@ router.post(
   "/",
   authRequired,
   requireAdmin,
+  upload.single("image"),
   validateBody(
     z.object({
       name: z.string().min(1).max(120),
       description: z.string().min(1).max(1200),
-      price: z.number().nonnegative(),
-      imageUrl: z.string().url(),
+      price: z.coerce.number().nonnegative(),
       category: z.enum(["starters", "main", "desserts"]),
-      isAvailable: z.boolean().optional()
+      isAvailable: z.coerce.boolean().optional()
     })
   ),
   create
@@ -53,15 +53,15 @@ router.put(
   "/:id",
   authRequired,
   requireAdmin,
+  upload.single("image"),
   validateParams(z.object({ id: z.string().min(1) })),
   validateBody(
     z.object({
       name: z.string().min(1).max(120).optional(),
       description: z.string().min(1).max(1200).optional(),
-      price: z.number().nonnegative().optional(),
-      imageUrl: z.string().url().optional(),
+      price: z.coerce.number().nonnegative().optional(),
       category: z.enum(["starters", "main", "desserts"]).optional(),
-      isAvailable: z.boolean().optional()
+      isAvailable: z.coerce.boolean().optional()
     })
   ),
   update

@@ -17,7 +17,7 @@ const userSchema = new mongoose.Schema(
     name: { type: String, required: true, trim: true, maxlength: 80 },
     email: { type: String, required: true, unique: true, lowercase: true, trim: true },
     passwordHash: { type: String, select: false },
-    phone: { type: String, trim: true, default: "" },
+    phone: { type: Number, trim: true, },
     address: { type: addressSchema, default: () => ({}) },
     role: { type: String, enum: ["customer", "admin"], default: "customer" },
     googleId: { type: String, default: "", index: true }

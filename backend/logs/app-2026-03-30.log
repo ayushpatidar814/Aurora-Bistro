@@ -1,0 +1,85 @@
+{"level":"error","message":"Email already in use","path":"/api/v1/auth/register","statusCode":409,"timestamp":"2026-03-30T05:55:44.413Z"}
+{"level":"warn","message":"Google OAuth not configured (missing client id/secret). /auth/google will fail until env is set.","timestamp":"2026-03-30T07:36:49.271Z"}
+{"level":"info","message":"Connected to MongoDB","timestamp":"2026-03-30T07:36:50.766Z"}
+{"level":"info","message":"Server listening on : 4000","timestamp":"2026-03-30T07:36:51.079Z"}
+{"level":"warn","message":"Google OAuth not configured (missing client id/secret). /auth/google will fail until env is set.","timestamp":"2026-03-30T07:47:55.801Z"}
+{"level":"info","message":"Connected to MongoDB","timestamp":"2026-03-30T07:47:56.688Z"}
+{"level":"info","message":"Server listening on : 4000","timestamp":"2026-03-30T07:47:57.014Z"}
+{"level":"warn","message":"Google OAuth not configured (missing client id/secret). /auth/google will fail until env is set.","timestamp":"2026-03-30T07:51:58.608Z"}
+{"level":"info","message":"Connected to MongoDB","timestamp":"2026-03-30T07:52:00.040Z"}
+{"level":"info","message":"Server listening on : 4000","timestamp":"2026-03-30T07:52:00.407Z"}
+{"level":"warn","message":"Google OAuth not configured (missing client id/secret). /auth/google will fail until env is set.","timestamp":"2026-03-30T07:52:14.364Z"}
+{"level":"info","message":"Connected to MongoDB","timestamp":"2026-03-30T07:52:15.235Z"}
+{"level":"info","message":"Server listening on : 4000","timestamp":"2026-03-30T07:52:15.610Z"}
+{"level":"warn","message":"Google OAuth not configured (missing client id/secret). /auth/google will fail until env is set.","timestamp":"2026-03-30T07:52:31.724Z"}
+{"level":"info","message":"Connected to MongoDB","timestamp":"2026-03-30T07:52:32.448Z"}
+{"level":"info","message":"Server listening on : 4000","timestamp":"2026-03-30T07:52:32.809Z"}
+{"level":"warn","message":"Google OAuth not configured (missing client id/secret). /auth/google will fail until env is set.","timestamp":"2026-03-30T07:52:58.594Z"}
+{"level":"info","message":"Connected to MongoDB","timestamp":"2026-03-30T07:52:59.473Z"}
+{"level":"info","message":"Server listening on : 4000","timestamp":"2026-03-30T07:52:59.881Z"}
+{"level":"warn","message":"Google OAuth not configured (missing client id/secret). /auth/google will fail until env is set.","timestamp":"2026-03-30T07:53:02.607Z"}
+{"level":"info","message":"Connected to MongoDB","timestamp":"2026-03-30T07:53:03.415Z"}
+{"level":"info","message":"Server listening on : 4000","timestamp":"2026-03-30T07:53:03.743Z"}
+{"level":"warn","message":"Google OAuth not configured (missing client id/secret). /auth/google will fail until env is set.","timestamp":"2026-03-30T07:53:06.742Z"}
+{"level":"info","message":"Connected to MongoDB","timestamp":"2026-03-30T07:53:07.461Z"}
+{"level":"info","message":"Server listening on : 4000","timestamp":"2026-03-30T07:53:07.824Z"}
+{"level":"warn","message":"Google OAuth not configured (missing client id/secret). /auth/google will fail until env is set.","timestamp":"2026-03-30T07:53:09.668Z"}
+{"level":"info","message":"Connected to MongoDB","timestamp":"2026-03-30T07:53:10.489Z"}
+{"level":"info","message":"Server listening on : 4000","timestamp":"2026-03-30T07:53:10.858Z"}
+{"level":"warn","message":"Google OAuth not configured (missing client id/secret). /auth/google will fail until env is set.","timestamp":"2026-03-30T07:53:57.591Z"}
+{"level":"info","message":"Connected to MongoDB","timestamp":"2026-03-30T07:53:58.470Z"}
+{"level":"info","message":"Server listening on : 4000","timestamp":"2026-03-30T07:53:58.830Z"}
+{"details":[{"message":"Required","path":"name"},{"message":"Required","path":"description"},{"message":"Required","path":"price"},{"message":"Required","path":"imageUrl"},{"message":"Required","path":"category"}],"level":"error","message":"Invalid request body","path":"/api/v1/menu","statusCode":400,"timestamp":"2026-03-30T07:58:31.482Z"}
+{"level":"warn","message":"Google OAuth not configured (missing client id/secret). /auth/google will fail until env is set.","timestamp":"2026-03-30T08:02:27.110Z"}
+{"level":"info","message":"Connected to MongoDB","timestamp":"2026-03-30T08:02:27.907Z"}
+{"level":"info","message":"Server listening on : 4000","timestamp":"2026-03-30T08:02:28.222Z"}
+{"level":"warn","message":"Google OAuth not configured (missing client id/secret). /auth/google will fail until env is set.","timestamp":"2026-03-30T08:02:32.440Z"}
+{"level":"info","message":"Connected to MongoDB","timestamp":"2026-03-30T08:02:33.074Z"}
+{"level":"info","message":"Server listening on : 4000","timestamp":"2026-03-30T08:02:33.374Z"}
+{"details":[{"message":"Required","path":"name"},{"message":"Required","path":"description"},{"message":"Required","path":"price"},{"message":"Required","path":"category"}],"level":"error","message":"Invalid request body","path":"/api/v1/menu","statusCode":400,"timestamp":"2026-03-30T08:02:36.782Z"}
+{"level":"warn","message":"Google OAuth not configured (missing client id/secret). /auth/google will fail until env is set.","timestamp":"2026-03-30T08:03:24.250Z"}
+{"level":"info","message":"Connected to MongoDB","timestamp":"2026-03-30T08:03:24.925Z"}
+{"level":"info","message":"Server listening on : 4000","timestamp":"2026-03-30T08:03:25.233Z"}
+{"details":[{"message":"Required","path":"name"},{"message":"Required","path":"description"},{"message":"Required","path":"price"},{"message":"Required","path":"category"}],"level":"error","message":"Invalid request body","path":"/api/v1/menu","statusCode":400,"timestamp":"2026-03-30T08:03:59.843Z"}
+{"level":"warn","message":"Google OAuth not configured (missing client id/secret). /auth/google will fail until env is set.","timestamp":"2026-03-30T08:05:46.118Z"}
+{"level":"info","message":"Connected to MongoDB","timestamp":"2026-03-30T08:05:47.085Z"}
+{"level":"info","message":"Server listening on : 4000","timestamp":"2026-03-30T08:05:47.427Z"}
+{"level":"warn","message":"Google OAuth not configured (missing client id/secret). /auth/google will fail until env is set.","timestamp":"2026-03-30T08:05:55.078Z"}
+{"level":"info","message":"Connected to MongoDB","timestamp":"2026-03-30T08:05:55.872Z"}
+{"level":"info","message":"Server listening on : 4000","timestamp":"2026-03-30T08:05:56.254Z"}
+{"details":[{"message":"Expected number, received string","path":"price"},{"message":"Expected boolean, received string","path":"isAvailable"}],"level":"error","message":"Invalid request body","path":"/api/v1/menu","statusCode":400,"timestamp":"2026-03-30T08:06:04.814Z"}
+{"level":"warn","message":"Google OAuth not configured (missing client id/secret). /auth/google will fail until env is set.","timestamp":"2026-03-30T08:06:17.284Z"}
+{"level":"info","message":"Connected to MongoDB","timestamp":"2026-03-30T08:06:17.995Z"}
+{"level":"info","message":"Server listening on : 4000","timestamp":"2026-03-30T08:06:18.339Z"}
+{"details":[{"message":"Expected number, received string","path":"price"},{"message":"Expected boolean, received string","path":"isAvailable"}],"level":"error","message":"Invalid request body","path":"/api/v1/menu","statusCode":400,"timestamp":"2026-03-30T08:06:25.617Z"}
+{"level":"warn","message":"Google OAuth not configured (missing client id/secret). /auth/google will fail until env is set.","timestamp":"2026-03-30T08:11:25.244Z"}
+{"level":"info","message":"Connected to MongoDB","timestamp":"2026-03-30T08:11:26.109Z"}
+{"level":"info","message":"Server listening on : 4000","timestamp":"2026-03-30T08:11:26.488Z"}
+{"details":[{"message":"Expected boolean, received string","path":"isAvailable"}],"level":"error","message":"Invalid request body","path":"/api/v1/menu","statusCode":400,"timestamp":"2026-03-30T08:11:33.388Z"}
+{"level":"warn","message":"Google OAuth not configured (missing client id/secret). /auth/google will fail until env is set.","timestamp":"2026-03-30T08:13:19.022Z"}
+{"level":"info","message":"Connected to MongoDB","timestamp":"2026-03-30T08:13:19.896Z"}
+{"level":"info","message":"Server listening on : 4000","timestamp":"2026-03-30T08:13:20.229Z"}
+{"level":"error","message":"uploadToCloudinary is not defined","path":"/api/v1/menu","statusCode":500,"timestamp":"2026-03-30T08:13:22.522Z"}
+{"level":"error","message":"uploadToCloudinary is not defined","path":"/api/v1/menu","statusCode":500,"timestamp":"2026-03-30T08:14:19.520Z"}
+{"level":"error","message":"uploadToCloudinary is not defined","path":"/api/v1/menu","statusCode":500,"timestamp":"2026-03-30T08:14:22.972Z"}
+{"level":"warn","message":"Google OAuth not configured (missing client id/secret). /auth/google will fail until env is set.","timestamp":"2026-03-30T08:14:51.730Z"}
+{"level":"info","message":"Connected to MongoDB","timestamp":"2026-03-30T08:14:52.493Z"}
+{"level":"info","message":"Server listening on : 4000","timestamp":"2026-03-30T08:14:52.874Z"}
+{"level":"error","message":"Must supply api_key","path":"/api/v1/menu","statusCode":500,"timestamp":"2026-03-30T08:14:54.621Z"}
+{"level":"warn","message":"Google OAuth not configured (missing client id/secret). /auth/google will fail until env is set.","timestamp":"2026-03-30T08:16:53.575Z"}
+{"level":"info","message":"Connected to MongoDB","timestamp":"2026-03-30T08:16:54.671Z"}
+{"level":"info","message":"Server listening on : 4000","timestamp":"2026-03-30T08:16:55.013Z"}
+{"level":"error","message":"Must supply api_key","path":"/api/v1/menu","statusCode":500,"timestamp":"2026-03-30T08:17:06.769Z"}
+{"level":"warn","message":"Google OAuth not configured (missing client id/secret). /auth/google will fail until env is set.","timestamp":"2026-03-30T08:17:25.009Z"}
+{"level":"info","message":"Connected to MongoDB","timestamp":"2026-03-30T08:17:25.724Z"}
+{"level":"info","message":"Server listening on : 4000","timestamp":"2026-03-30T08:17:26.042Z"}
+{"level":"warn","message":"Google OAuth not configured (missing client id/secret). /auth/google will fail until env is set.","timestamp":"2026-03-30T08:17:28.910Z"}
+{"level":"info","message":"Connected to MongoDB","timestamp":"2026-03-30T08:17:29.744Z"}
+{"level":"info","message":"Server listening on : 4000","timestamp":"2026-03-30T08:17:30.093Z"}
+{"level":"error","message":"Must supply api_key","path":"/api/v1/menu","statusCode":500,"timestamp":"2026-03-30T08:17:30.302Z"}
+{"level":"warn","message":"Google OAuth not configured (missing client id/secret). /auth/google will fail until env is set.","timestamp":"2026-03-30T08:19:39.585Z"}
+{"level":"info","message":"Connected to MongoDB","timestamp":"2026-03-30T08:19:40.659Z"}
+{"level":"info","message":"Server listening on : 4000","timestamp":"2026-03-30T08:19:41.009Z"}
+{"level":"warn","message":"Google OAuth not configured (missing client id/secret). /auth/google will fail until env is set.","timestamp":"2026-03-30T08:38:22.513Z"}
+{"level":"info","message":"Connected to MongoDB","timestamp":"2026-03-30T08:38:23.128Z"}
+{"level":"info","message":"Server listening on : 4000","timestamp":"2026-03-30T08:38:23.420Z"}

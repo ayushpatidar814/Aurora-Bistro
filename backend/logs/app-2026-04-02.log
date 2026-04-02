@@ -1,0 +1,3 @@
+{"level":"warn","message":"Google OAuth not configured (missing client id/secret). /auth/google will fail until env is set.","timestamp":"2026-04-02T03:43:22.011Z"}
+{"level":"info","message":"Connected to MongoDB","timestamp":"2026-04-02T03:43:23.760Z"}
+{"level":"info","message":"Server listening on : 4000","timestamp":"2026-04-02T03:43:24.083Z"}

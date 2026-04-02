@@ -1,0 +1,2 @@
+{"details":[{"message":"Invalid enum value. Expected 'starters' | 'main' | 'desserts', received 'beverages'","path":"category"}],"level":"error","message":"Invalid request body","path":"/api/v1/menu/69c653ced86d89b46f0424c0","statusCode":400,"timestamp":"2026-04-01T08:04:46.277Z"}
+{"details":[{"message":"Invalid enum value. Expected 'starters' | 'main' | 'desserts', received 'beverages'","path":"category"}],"level":"error","message":"Invalid request body","path":"/api/v1/menu/69c653ced86d89b46f0424c0","statusCode":400,"timestamp":"2026-04-01T08:05:07.914Z"}

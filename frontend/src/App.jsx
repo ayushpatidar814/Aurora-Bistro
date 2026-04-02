@@ -19,7 +19,7 @@ import AdminPage from "./pages/admin/AdminPage";
 
 export default function App() {
   return (
-    <div className="min-h-screen bg-neutral-950">
+    <div className="min-h-screen bg-white text-black dark:bg-neutral-950 dark:text-white">
       <Navbar />
       <main className="mx-auto max-w-6xl px-4">
         <Routes>

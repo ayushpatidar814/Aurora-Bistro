@@ -42,10 +42,10 @@ export default function GoogleAuth() {
   }, []);
 
   return (
-    <div className="py-10">
-      <div className="mx-auto max-w-md rounded-3xl border border-white/10 bg-white/5 p-6 text-white/80">
+    <div className="py-10 bg-white text-black dark:bg-neutral-950 dark:text-white min-h-screen">
+      <div className="mx-auto max-w-md rounded-3xl border border-gray-200 bg-white p-6 text-gray-700 dark:border-white/10 dark:bg-white/5 dark:text-white/80">
         {error ? (
-          <div className="text-sm text-red-200">{error}</div>
+          <div className="text-sm text-red-600 dark:text-gray-200">{error}</div>
         ) : (
           <div className="text-sm">Signing you in with Google...</div>
         )}

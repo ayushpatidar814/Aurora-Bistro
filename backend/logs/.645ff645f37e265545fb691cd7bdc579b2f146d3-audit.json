@@ -19,6 +19,36 @@
             "date": 1774593775276,
             "name": "logs\\app-2026-03-27.log",
             "hash": "404385ccdb9e371e4b1b4b8b0d7bd12cd5bac6925c119fa9bdc3658dc81d071d"
+        },
+        {
+            "date": 1774670658520,
+            "name": "logs\\app-2026-03-28.log",
+            "hash": "c8a73af8fa4eb119c48ce2daea9b4dc5138134ef71146d266bbad377f421e985"
+        },
+        {
+            "date": 1774798095970,
+            "name": "logs\\app-2026-03-29.log",
+            "hash": "f539e9957d5e88f38081f0b6f5c5adc96ae19137f6ab7796a070956fa9c2c603"
+        },
+        {
+            "date": 1774850144463,
+            "name": "logs\\app-2026-03-30.log",
+            "hash": "15234591ee27794f55060291f2da09637bb01619469dd38411d8f6231543485d"
+        },
+        {
+            "date": 1774931744999,
+            "name": "logs\\app-2026-03-31.log",
+            "hash": "fa5c9c3b1a01a0851a7ad63db458919e0f2ea535863287b1bc5c12bb33e8bacc"
+        },
+        {
+            "date": 1775030686283,
+            "name": "logs\\app-2026-04-01.log",
+            "hash": "0bd755e3f0483b207d08e93011587f549d078a383e5877e491a0b5f17b18f69a"
+        },
+        {
+            "date": 1775101400407,
+            "name": "logs\\app-2026-04-02.log",
+            "hash": "e14e274dadce5873049a31fdc5715c384233300c054132f6fd136c14c6c58deb"
         }
     ],
     "hashType": "sha256"

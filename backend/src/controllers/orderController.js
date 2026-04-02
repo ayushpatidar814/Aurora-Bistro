@@ -3,6 +3,8 @@ import { MenuItem } from "../models/MenuItem.js";
 import { Order } from "../models/Order.js";
 import { createAuditLog } from "../services/auditTrail.js";
 import { processPayment } from "../services/paymentService.js";
+import { Cart } from "../models/Cart.js";
+import mongoose from "mongoose";
 
 async function create(req, res, next) {
   try {
@@ -58,6 +60,12 @@ async function create(req, res, next) {
       total,
       status: "placed"
     });
+
+    const cart = await Cart.findOneAndUpdate(
+      { userId: new mongoose.Types.ObjectId(userId) },
+      { $set: { items: [] }},
+      { new: true }
+    );
 
     await createAuditLog({
       action: "ORDER_PLACED",

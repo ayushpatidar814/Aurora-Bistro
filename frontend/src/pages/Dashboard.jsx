@@ -10,7 +10,7 @@ export default function Dashboard() {
   const [user, setUser] = useState(null);
   const [orders, setOrders] = useState([]);
   const [error, setError] = useState("");
-
+  
   const [form, setForm] = useState({
     name: "",
     phone: "",
@@ -23,6 +23,7 @@ export default function Dashboard() {
       country: ""
     }
   });
+
 
   useEffect(() => {
     let mounted = true;
@@ -87,10 +88,10 @@ export default function Dashboard() {
   const totalOrders = useMemo(() => orders.length, [orders]);
 
   return (
-    <div className="py-8">
-      <h1 className="text-2xl font-semibold text-white">Dashboard</h1>
+    <div className="py-8 text-black dark:text-white">
+      <h1 className="text-2xl font-semibold text-gray-900 dark:text-white">Dashboard</h1>
       {placed ? (
-        <div className="mt-4 rounded-2xl border border-emerald-400/30 bg-emerald-400/10 p-3 text-sm text-emerald-100">
+        <div className="mt-4 rounded-2xl border border-emerald-400/30 bg-emerald-100 dark:bg-emarald-400/10 p-3 text-sm text-emarald-700 dark:text-emerald-100">
           Order placed successfully.
         </div>
       ) : null}
@@ -98,32 +99,32 @@ export default function Dashboard() {
       {loading ? (
         <div className="mt-6 grid gap-6 lg:grid-cols-3">
           {Array.from({ length: 2 }).map((_, i) => (
-            <div key={i} className="h-48 animate-pulse rounded-3xl bg-white/5" />
+            <div key={i} className="h-48 animate-pulse rounded-3xl bg-gray-200 dark:bg-white/5" />
           ))}
         </div>
       ) : (
         <div className="mt-6 grid gap-6 lg:grid-cols-3">
-          <section className="rounded-3xl border border-white/10 bg-white/5 p-5 lg:col-span-1">
-            <div className="text-sm font-semibold text-white/90">Profile</div>
-            {error ? <div className="mt-3 rounded-2xl border border-red-400/30 bg-red-400/10 p-3 text-sm text-red-200">{error}</div> : null}
+          <section className="rounded-3xl border border-gray-200 dark:border-white/10 bg-white dark:bg-white/5 p-5 lg:col-span-1">
+            <div className="text-sm font-semibold text-gray-800 dark:text-white/90">Profile</div>
+            {error ? <div className="mt-3 rounded-2xl border border-red-400/30 bg-red-100 dark:bg-red-400/10 p-3 text-sm text-red-600 dark:text-red-200">{error}</div> : null}
 
             <form onSubmit={onUpdate} className="mt-4 space-y-3">
               <input
-                className="w-full rounded-2xl border border-white/10 bg-white/5 px-4 py-2 text-sm text-white placeholder:text-white/40 focus:outline-none focus:ring-2 focus:ring-white/20"
+                className="input"
                 value={form.name}
                 onChange={(e) => setForm((f) => ({ ...f, name: e.target.value }))}
                 placeholder="Name"
               />
               <input
-                className="w-full rounded-2xl border border-white/10 bg-white/5 px-4 py-2 text-sm text-white placeholder:text-white/40 focus:outline-none focus:ring-2 focus:ring-white/20"
+                className="input"
                 value={form.phone}
                 onChange={(e) => setForm((f) => ({ ...f, phone: e.target.value }))}
                 placeholder="Phone (optional)"
               />
 
-              <div className="pt-2 text-sm font-semibold text-white/70">Address</div>
+              <div className="pt-2 text-sm font-semibold text-gray-600 dark:text-white/70">Address</div>
               <input
-                className="w-full rounded-2xl border border-white/10 bg-white/5 px-4 py-2 text-sm text-white placeholder:text-white/40 focus:outline-none focus:ring-2 focus:ring-white/20"
+                className="input"
                 value={form.address.line1}
                 onChange={(e) =>
                   setForm((f) => ({ ...f, address: { ...f.address, line1: e.target.value } }))
@@ -131,7 +132,7 @@ export default function Dashboard() {
                 placeholder="Line 1"
               />
               <input
-                className="w-full rounded-2xl border border-white/10 bg-white/5 px-4 py-2 text-sm text-white placeholder:text-white/40 focus:outline-none focus:ring-2 focus:ring-white/20"
+                className="input"
                 value={form.address.line2}
                 onChange={(e) =>
                   setForm((f) => ({ ...f, address: { ...f.address, line2: e.target.value } }))
@@ -140,7 +141,7 @@ export default function Dashboard() {
               />
               <div className="grid gap-3 sm:grid-cols-2">
                 <input
-                  className="rounded-2xl border border-white/10 bg-white/5 px-4 py-2 text-sm text-white placeholder:text-white/40 focus:outline-none focus:ring-2 focus:ring-white/20"
+                  className="input"
                   value={form.address.city}
                   onChange={(e) =>
                     setForm((f) => ({ ...f, address: { ...f.address, city: e.target.value } }))
@@ -148,7 +149,7 @@ export default function Dashboard() {
                   placeholder="City"
                 />
                 <input
-                  className="rounded-2xl border border-white/10 bg-white/5 px-4 py-2 text-sm text-white placeholder:text-white/40 focus:outline-none focus:ring-2 focus:ring-white/20"
+                  className="input"
                   value={form.address.state}
                   onChange={(e) =>
                     setForm((f) => ({ ...f, address: { ...f.address, state: e.target.value } }))
@@ -156,7 +157,7 @@ export default function Dashboard() {
                   placeholder="State"
                 />
                 <input
-                  className="rounded-2xl border border-white/10 bg-white/5 px-4 py-2 text-sm text-white placeholder:text-white/40 focus:outline-none focus:ring-2 focus:ring-white/20 sm:col-span-2"
+                  className="input sm:col-span-2"
                   value={form.address.postalCode}
                   onChange={(e) =>
                     setForm((f) => ({ ...f, address: { ...f.address, postalCode: e.target.value } }))
@@ -165,7 +166,7 @@ export default function Dashboard() {
                 />
               </div>
               <input
-                className="w-full rounded-2xl border border-white/10 bg-white/5 px-4 py-2 text-sm text-white placeholder:text-white/40 focus:outline-none focus:ring-2 focus:ring-white/20"
+                className="input"
                 value={form.address.country}
                 onChange={(e) =>
                   setForm((f) => ({ ...f, address: { ...f.address, country: e.target.value } }))
@@ -173,44 +174,44 @@ export default function Dashboard() {
                 placeholder="Country"
               />
 
-              <button className="w-full rounded-2xl bg-white px-4 py-2.5 text-sm font-semibold text-neutral-950 hover:bg-white/90" type="submit">
+              <button className="w-full rounded-2xl bg-gray-900 dark:bg-white px-4 py-2.5 text-sm font-semibold text-white dark:text-neutral-950 hover:opacity-90" type="submit">
                 Save profile
               </button>
             </form>
           </section>
 
-          <section className="rounded-3xl border border-white/10 bg-white/5 p-5 lg:col-span-2">
+          <section className="rounded-3xl border border-gray-200 dark:border-white/10 bg-white dark:bg-white/5 p-5 lg:col-span-2">
             <div className="flex items-center justify-between gap-3">
               <div>
-                <div className="text-sm font-semibold text-white/90">Order history</div>
-                <div className="mt-1 text-xs text-white/60">{totalOrders} orders</div>
+                <div className="text-sm font-semibold text-gray-800 dark:text-white/90">Order history</div>
+                <div className="mt-1 text-xs text-gray-500 dark:text-white/60">{totalOrders} orders</div>
               </div>
             </div>
 
             {orders.length === 0 ? (
-              <div className="mt-4 text-sm text-white/60">No orders yet.</div>
+              <div className="mt-4 text-sm text-gray-500 dark:text-white/60">No orders yet.</div>
             ) : (
               <div className="mt-4 space-y-3">
                 {orders.map((o) => (
-                  <div key={o._id} className="rounded-2xl border border-white/10 bg-white/5 p-4">
+                  <div key={o._id} className="rounded-2xl border border-gray-200 dark:border-white/10 bg-gray-50 dark:bg-white/5 p-4">
                     <div className="flex items-start justify-between gap-3">
                       <div>
-                        <div className="text-sm font-semibold text-white">
+                        <div className="text-sm font-semibold text-gray-900 dark:text-white">
                           Order #{o._id.slice(-6)}
                         </div>
-                        <div className="mt-1 text-xs text-white/60">
+                        <div className="mt-1 text-xs text-gray-500 dark:text-white/60">
                           Placed: {new Date(o.createdAt).toLocaleString()}
                         </div>
                       </div>
                       <div className="text-right">
-                        <div className="text-sm font-semibold text-white">${Number(o.total).toFixed(2)}</div>
-                        <div className="mt-1 text-xs text-white/60">
-                          Status: <span className="text-white/80">{o.status}</span>
+                        <div className="text-sm font-semibold text-gray-900 dark:text-white">${Number(o.total).toFixed(2)}</div>
+                        <div className="mt-1 text-xs text-gray-500 dark:text-white/60">
+                          Status: <span className="text-gray-700 dark:text-white/80">{o.status}</span>
                         </div>
                       </div>
                     </div>
 
-                    <div className="mt-3 text-xs text-white/70">
+                    <div className="mt-3 text-xs text-gray-600 dark:text-white/70">
                       {o.items.slice(0, 3).map((it, idx) => (
                         <span key={idx}>
                           {it.name} x{it.quantity}

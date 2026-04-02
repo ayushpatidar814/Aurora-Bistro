@@ -1,6 +1,7 @@
 import { MenuItem } from "../models/MenuItem.js";
 import { AppError } from "../utils/AppError.js";
 import { createAuditLog } from "../services/auditTrail.js";
+import { uploadToCloudinary } from "../utils/uploadToCloudinary.js";
 
 async function getAll(req, res, next) {
   try {
@@ -65,8 +66,16 @@ async function getById(req, res, next) {
 
 async function create(req, res, next) {
   try {
+    let imageUrl = "";
+
+    if (req.file) {
+      const uploaded = await uploadToCloudinary(req.file.buffer);
+      imageUrl = uploaded.secure_url;
+    }
+
     const item = await MenuItem.create({
       ...req.body,
+      imageUrl,
       isAvailable: typeof req.body.isAvailable === "boolean" ? req.body.isAvailable : true
     });
 
@@ -90,6 +99,11 @@ async function update(req, res, next) {
 
     const item = await MenuItem.findById(id);
     if (!item) return next(new AppError(404, "Menu item not found"));
+
+    if (req.file) {
+      const uploaded = await uploadToCloudinary(req.file.buffer);
+      item.imageUrl = uploaded.secure_url;
+    }
 
     Object.assign(item, req.body);
     await item.save();
