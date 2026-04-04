@@ -6,11 +6,20 @@ import { logger } from "./config/logger.js";
 import { seedMenuIfEmpty } from "./seed/seedMenu.js";
 
 async function start() {
-  initPassport();
-  configDotenv();
-  await connectMongo();
-  await seedMenuIfEmpty();
-  app.listen(process.env.PORT, () => logger.info(`Server listening on : ${process.env.PORT}`));
+    initPassport();
+    configDotenv();
+    const PORT = process.env.PORT || 5000;
+
+    connectMongo()
+      .then(() => {
+        return seedMenuIfEmpty();
+      })
+      .catch((err) => {
+        console.error("STEP ERROR:", err.message);
+      });
+    app.listen(PORT, "0.0.0.0", () => {
+      console.log(`Server running on ${PORT}`);
+    });
 }
 
 start().catch((err) => {
